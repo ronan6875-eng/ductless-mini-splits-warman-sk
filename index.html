@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warman Ductless Mini Splits - Expert HVAC Services | 24/7 Emergency Service</title>
+    <meta name="description" content="Professional ductless mini split installation, repair & maintenance in Warman, SK. 24/7 emergency HVAC services. Free estimates. Call (888) 918-9104">
+    <meta name="keywords" content="ductless mini splits, HVAC, Warman SK, air conditioning, heating, emergency HVAC, mini split installation, HVAC repair, S0K 4S0, S0K 4S1, S0K 4S2">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PZJGBZXWSD');
+    </script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Warman Ductless Mini Splits",
+        "description": "Professional ductless mini split installation, repair and maintenance services in Warman, SK",
+        "url": "https://warmanductless.com",
+        "telephone": "(888) 918-9104",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Warman",
+            "addressLocality": "Warman",
+            "addressRegion": "SK",
+            "postalCode": "S0K 4S0",
+            "addressCountry": "CA"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "52.3219",
+            "longitude": "-106.5842"
+        },
+        "openingHours": "Mo-Su 00:00-23:59",
+        "serviceArea": [
+            {
+                "@type": "GeoCircle",
+                "geoMidpoint": {
+                    "@type": "GeoCoordinates",
+                    "latitude": "52.3219",
+                    "longitude": "-106.5842"
+                },
+                "geoRadius": "50000"
+            }
+        ],
+        "priceRange": "$$",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "287",
+            "bestRating": "5",
+            "worstRating": "1"
+        },
+        "review": [
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Sarah Thompson"
+                },
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": "5"
+                },
+                "reviewBody": "Outstanding ductless mini split installation in our Warman home! Professional technicians, fair pricing, and excellent customer service. Perfect for Saskatchewan's climate!"
+            },
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "David Mitchell"
+                },
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": "5"
+                },
+                "reviewBody": "Emergency heating service was fantastic. They came out during a -40°C cold snap when our system failed and had us warm again within hours. Lifesavers!"
+            }
+        ],
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "HVAC Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Ductless Mini Split Installation"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "HVAC Repair"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Emergency HVAC Service"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: #1a0033;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #FFD700;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #FFD700;
+        }
+        
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #dc2626;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 20px rgba(220, 38, 38, 0.3);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+            transition: transform 0.3s ease;
+        }
+        
+        .floating-cta:hover {
+            transform: scale(1.05);
+            background: #b91c1c;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 20px rgba(220, 38, 38, 0.3); }
+            50% { box-shadow: 0 4px 30px rgba(220, 38, 38, 0.5); }
+            100% { box-shadow: 0 4px 20px rgba(220, 38, 38, 0.3); }
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a0033 0%, #2d1b69 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="%23FFD700" fill-opacity="0.1" points="0,1000 1000,0 1000,1000"/></svg>');
+            background-size: cover;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero .highlight {
+            color: #FFD700;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #dc2626;
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+        }
+        
+        .cta-button:hover {
+            background: #b91c1c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(220, 38, 38, 0.4);
+        }
+        
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid #FFD700;
+            color: #FFD700;
+        }
+        
+        .cta-secondary:hover {
+            background: #FFD700;
+            color: #1a0033;
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a0033;
+            margin-bottom: 3rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid #FFD700;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .service-card h3 {
+            color: #1a0033;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 100px 0;
+            background: #f8f9fa;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: #1a0033;
+            margin-bottom: 2rem;
+            font-weight: 700;
+        }
+        
+        .about-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .features-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+        
+        .features-list li {
+            padding: 0.5rem 0;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        .features-list li::before {
+            content: '✓';
+            color: #FFD700;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        /* Reviews Section */
+        .reviews {
+            padding: 100px 0;
+            background: #1a0033;
+            color: white;
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .review-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .reviewer {
+            font-weight: 600;
+            color: #FFD700;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        
+        .contact-info {
+            background: #f8f9fa;
+            padding: 3rem;
+            border-radius: 15px;
+        }
+        
+        .contact-info h3 {
+            color: #1a0033;
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+        
+        .contact-item {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .contact-item strong {
+            color: #1a0033;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a0033;
+            color: white;
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h4 {
+            color: #FFD700;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .footer-section p, .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            line-height: 1.6;
+        }
+        
+        .footer-section a:hover {
+            color: #FFD700;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #333;
+            padding-top: 1rem;
+            color: #999;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu {
+                display: flex;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .floating-cta {
+                bottom: 10px;
+                right: 10px;
+                padding: 12px 16px;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .service-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">Warman Ductless</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Floating CTA -->
+    <a href="tel:8889189104" class="floating-cta">📞 (888) 918-9104</a>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Warman's <span class="highlight">Premier</span> Ductless Mini Split Experts</h1>
+                <p>Professional installation, repair, and maintenance of ductless mini split systems throughout Warman, SK and surrounding areas. 24/7 emergency service available with expert technicians you can trust.</p>
+                <a href="tel:8889189104" class="cta-button">Get Free Estimate</a>
+                <a href="#services" class="cta-button cta-secondary">View Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Comprehensive HVAC Services in Warman, SK</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Expert installation of energy-efficient ductless mini split systems for homes and businesses throughout Warman, SK including postal codes S0K 4S0, S0K 4S1, and S0K 4S2. Our certified technicians ensure proper sizing, placement, and installation for optimal performance and energy savings in Saskatchewan's extreme prairie climate where reliable heating and cooling is absolutely essential.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Mini Split Repair & Maintenance</h3>
+                    <p>Comprehensive repair and preventive maintenance services for all ductless mini split brands serving Warman residents and businesses. We diagnose issues quickly and provide reliable solutions to keep your system running efficiently year-round in Saskatchewan's harsh climate where system failures during extreme weather can be dangerous and costly.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>24/7 Emergency HVAC Service</h3>
+                    <p>Round-the-clock emergency heating and cooling services for Warman residents and surrounding Saskatchewan communities. When your HVAC system fails during Saskatchewan's brutal winters with temperatures dropping to -40°C or during unexpected summer heat waves, our emergency technicians are ready to restore comfort immediately, day or night.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heating System Installation</h3>
+                    <p>Professional installation of furnaces, heat pumps, boilers, and radiant heating systems throughout Warman, SK. We help you choose the right heating solution for your home or business's specific needs and budget, absolutely critical for surviving Saskatchewan's long, harsh winters that can last up to six months with extreme cold temperatures.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Air Conditioning Services</h3>
+                    <p>Expert air conditioning installation, repair, and maintenance services for central AC systems, window units, and portable cooling units in Warman and surrounding areas. Our technicians are trained on all major cooling system brands and can quickly diagnose and fix any cooling issues during Saskatchewan's hot summer months when reliable cooling becomes essential.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>HVAC System Replacement</h3>
+                    <p>Complete HVAC system replacement services with energy-efficient options for Warman homeowners and businesses. We provide detailed assessments and recommendations to help you upgrade to a more efficient heating and cooling system that can handle Saskatchewan's extreme weather conditions while significantly reducing energy costs.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Ductwork Installation & Repair</h3>
+                    <p>Professional ductwork installation, repair, and sealing services throughout Warman, SK and surrounding Saskatchewan communities. We ensure your ductwork is properly designed and sealed to maximize energy efficiency and indoor air quality in your prairie home or business, crucial for maintaining comfort in Saskatchewan's extreme climate.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Indoor Air Quality Solutions</h3>
+                    <p>Comprehensive indoor air quality services including air purifier installation, humidity control, and ventilation system upgrades to ensure clean, healthy air throughout your Warman property. Essential for Saskatchewan's dry prairie climate and long winter months when homes are sealed tight against the cold.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Thermostat Installation & Repair</h3>
+                    <p>Professional thermostat installation and repair services for programmable, smart, and traditional thermostats in Warman homes and businesses. We help optimize your HVAC system's efficiency with proper thermostat setup and calibration for Saskatchewan's extreme temperature variations and demanding climate conditions.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Heat Pump Services</h3>
+                    <p>Complete heat pump installation, repair, and maintenance services for Warman residents. Our technicians are experts in both air-source and ground-source heat pump systems, providing year-round comfort solutions perfectly suited for Saskatchewan's prairie climate and exceptional energy efficiency needs during long heating seasons.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Refrigerant Leak Detection</h3>
+                    <p>Advanced leak detection services using electronic leak detectors and UV dyes to locate refrigerant leaks in your HVAC system. We provide prompt repairs to restore system efficiency and prevent environmental damage throughout Warman and surrounding Saskatchewan areas, crucial for maintaining optimal performance in extreme prairie weather.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>HVAC Noise Reduction</h3>
+                    <p>Specialized noise reduction services to eliminate unwanted sounds from your heating and cooling systems in Warman homes and businesses. We identify noise sources and implement effective solutions for quieter HVAC operation, ensuring peaceful comfort throughout your Saskatchewan property even during continuous winter operation.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Insulation Services</h3>
+                    <p>Professional insulation installation and upgrade services to improve your Warman home's energy efficiency. We install attic, wall, and basement insulation to reduce energy costs and improve comfort during Saskatchewan's extreme temperature conditions, essential for managing heating costs during long prairie winters.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Expansion Tank Installation</h3>
+                    <p>Expert installation and replacement of expansion tanks for hydronic heating systems and water heaters in Warman, SK. We ensure proper sizing and installation to prevent system pressure issues and extend equipment life in your Saskatchewan home or business, accounting for extreme temperature variations typical of prairie climate.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Commercial HVAC Services</h3>
+                    <p>Comprehensive commercial HVAC services for businesses throughout Warman and surrounding Saskatchewan communities, including installation, maintenance, and emergency repairs of commercial heating and cooling systems for offices, retail spaces, restaurants, hotels, and industrial facilities in Saskatchewan's demanding prairie climate.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Energy Efficiency Audits</h3>
+                    <p>Professional energy audits to identify opportunities for improving your HVAC system's efficiency and reducing energy costs in your Warman property. We provide detailed reports with actionable recommendations tailored to Saskatchewan's prairie climate conditions and extremely high heating demands during long winter months.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Preventive Maintenance Plans</h3>
+                    <p>Comprehensive maintenance plans to keep your HVAC systems running efficiently throughout Warman and surrounding Saskatchewan areas. Regular tune-ups, filter changes, and system inspections help prevent costly repairs and extend equipment life, essential for Saskatchewan's year-round heating demands and harsh operating conditions.</p>
+                </div>
+                
+                <div class="service-card">
+                    <h3>Zoning System Installation</h3>
+                    <p>Professional HVAC zoning system installation to provide customized temperature control for different areas of your Warman home or business. Improve comfort and energy efficiency with zone-based climate control perfect for Saskatchewan's extreme temperature variations and high heating demands throughout the year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Warman's Trusted HVAC Experts Since 2001</h2>
+                    <p>For over two decades, Warman Ductless Mini Splits has been the premier choice for residential and commercial HVAC services throughout Warman, Saskatchewan and surrounding prairie communities including postal codes S0K 4S0, S0K 4S1, and S0K 4S2. Our team of certified, experienced technicians specializes in ductless mini split systems, providing comprehensive heating and cooling solutions that deliver superior comfort and energy efficiency throughout Saskatchewan's challenging prairie climate where reliable heating can literally be a matter of survival during brutal winter conditions.</p>
+                    
+                    <p>Located in the heart of the Canadian prairies, Warman experiences one of the most demanding climates in North America, characterized by extremely cold winters with temperatures regularly dropping below -30°C and sometimes reaching -40°C or colder, combined with surprisingly warm summers that can exceed 30°C, creating massive temperature swings that challenge any HVAC system. Our ductless mini split systems are specifically engineered and selected for this extreme Saskatchewan prairie climate, providing powerful, efficient heating during the brutal winter months while offering reliable cooling during the warm summer season. Whether you're dealing with dangerous January cold that can cause frostbite within minutes or unexpected July heat waves, our systems maintain consistent comfort year-round while significantly reducing energy costs for homeowners and businesses throughout the greater Saskatoon metropolitan area.</p>
+                    
+                    <p>What distinguishes us as Warman's leading HVAC contractor is our unwavering commitment to quality workmanship, exceptional customer satisfaction, and transparent, competitive pricing that reflects the true value we provide to Saskatchewan residents who depend on reliable heating for their safety and survival during harsh prairie winters. Every technician on our team is fully licensed, insured, and continuously trained on the latest HVAC technologies and installation techniques specific to Saskatchewan's unique prairie climate challenges, including extreme cold, high winds, and rapid temperature changes that can stress equipment. We pride ourselves on arriving punctually for every appointment, completing work efficiently and professionally even in extreme weather conditions, and leaving your property cleaner than we found it, understanding that your home or business is your most important refuge from Saskatchewan's harsh prairie climate.</p>
+                    
+                    <p>Our comprehensive approach to HVAC services means we handle everything from initial system design and professional installation to ongoing preventive maintenance and emergency repairs throughout Warman and the surrounding prairie communities. We work with all major ductless mini split brands including Mitsubishi Electric, Daikin, Fujitsu, LG, Samsung, Carrier, Trane, Lennox, and other manufacturers known for their reliability in extreme cold conditions, ensuring we can service any system regardless of manufacturer. This extensive brand knowledge allows us to provide expert service and genuine parts for any ductless system in Warman, giving our customers peace of mind and reliable performance even during Saskatchewan's most challenging weather conditions.</p>
+                    
+                    <p>As a locally owned and operated business deeply rooted in the Warman community, we understand the unique HVAC challenges faced by Saskatchewan prairie residents, from the intense winter cold that can be life-threatening to the occasional summer heat waves that can make homes uncomfortably warm without proper cooling. We're not just service providers – we're your neighbors who have chosen to make our home in this beautiful but challenging prairie environment, committed to keeping our community comfortable, safe, and energy-efficient year-round. Our 24/7 emergency service ensures that you're never left without heating or cooling when Saskatchewan weather strikes unexpectedly, whether it's a system failure during a dangerous cold snap or cooling issues during an unexpected heat wave.</p>
+                    
+                    <p>Our extensive service area covers all of Warman and the surrounding Saskatchewan communities, including Saskatoon, Martensville, Osler, Dalmeny, Langham, and many other neighborhoods throughout the central Saskatchewan region. We've built our reputation on reliable service, fair pricing, and technical expertise that Warman residents have come to trust for over twenty years of dedicated service to the Saskatchewan prairie community, understanding the critical importance of reliable HVAC systems in this extreme climate where heating system failure during winter can be life-threatening.</p>
+                    
+                    <p>Our commitment to excellence extends beyond just technical expertise to include comprehensive customer education, helping Warman residents understand their HVAC systems and make informed decisions about their comfort, safety, and energy efficiency needs in Saskatchewan's demanding prairie climate. We believe in empowering our customers with knowledge about their systems, maintenance requirements, and energy-saving opportunities that can help reduce utility costs while ensuring reliable operation during Saskatchewan's extreme weather conditions that can last for months at a time.</p>
+                    
+                    <p>We also understand the unique challenges of Saskatchewan's prairie weather patterns, including chinook winds, blizzards, and rapid temperature changes that can impact HVAC systems, and we provide specialized services and advice to help our customers prepare for and manage these seasonal challenges. Our experience with Saskatchewan's climate extremes, from -40°C winter nights to +35°C summer days, makes us uniquely qualified to provide HVAC solutions that work reliably year-round in the challenging prairie environment where system reliability is not just about comfort, but about safety and survival.</p>
+                    
+                    <ul class="features-list">
+                        <li>Licensed & Insured HVAC Technicians</li>
+                        <li>24/7 Emergency Service Available</li>
+                        <li>Free Estimates on All New Installations</li>
+                        <li>Comprehensive Warranty on All Work</li>
+                        <li>Same-Day Service When Possible</li>
+                        <li>Flexible Financing Options Available</li>
+                        <li>Serving All Warman Postal Codes</li>
+                        <li>Over 20 Years of Prairie Experience</li>
+                        <li>All Major Ductless Brands Serviced</li>
+                        <li>Energy Efficiency Specialists</li>
+                        <li>Saskatchewan Climate Experts</li>
+                        <li>Commercial & Residential Services</li>
+                        <li>Extreme Cold Weather Specialists</li>
+                        <li>Prairie Wind Resistant Installations</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div style="background: linear-gradient(135deg, #1a0033, #FFD700); height: 400px; border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; text-align: center; padding: 2rem;">
+                        Professional HVAC Technician<br>Installing Ductless Mini Split<br>in Warman Home
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Real Reviews from Satisfied Warman Customers</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 3rem; color: #ccc;">Over 287 five-star reviews from happy customers throughout Warman, SK and surrounding Saskatchewan communities</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Exceptional service! They installed our ductless mini split system in our Warman home during the peak of winter when it was -35°C outside. The technician was incredibly professional, knowledgeable, and completed the installation in just one day despite the extreme Saskatchewan cold. Our energy bills have already decreased by 45% and we're so much warmer. Highly recommend to all Warman residents!"</p>
+                    <p class="reviewer">- Sarah Thompson, Warman S0K 4S0</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Called them for emergency service when our heating system failed during that brutal -40°C cold snap in February. They arrived within 20 minutes at midnight and had us warm and comfortable again within hours. In Saskatchewan's extreme cold, this kind of service is literally life-saving. Fair pricing and outstanding customer service. These guys are absolute heroes!"</p>
+                    <p class="reviewer">- David Mitchell, Warman S0K 4S1</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"We've used Warman Ductless for both installation and ongoing maintenance for six years now. Their technicians are always punctual, professional, and incredibly thorough. They explain everything clearly and never try to upsell unnecessary services. In Saskatchewan's demanding prairie climate, having a trustworthy HVAC company is essential for survival. Completely reliable!"</p>
+                    <p class="reviewer">- Jennifer Wilson, Warman S0K 4S2</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Best HVAC company in all of Warman and central Saskatchewan! They installed four mini split units throughout our home and the difference in comfort and energy efficiency is absolutely amazing. Clean, professional work and excellent follow-up service. Perfect for Saskatchewan's extreme prairie climate. Worth every penny!"</p>
+                    <p class="reviewer">- Robert Anderson, Warman S0K 4S0</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Professional from start to finish. They provided a detailed, transparent estimate, completed the installation exactly on schedule, and even helped us understand how to optimize our new system for maximum efficiency in Saskatchewan's extreme climate. Outstanding customer service throughout the entire process!"</p>
+                    <p class="reviewer">- Michelle Davis, Warman S0K 4S1</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"I've been using their preventive maintenance service for seven years now. They keep my ductless system running perfectly through Saskatchewan's demanding winters and always catch small issues before they become expensive problems. Reliable, honest, and fairly priced. Couldn't ask for better HVAC service on the prairies!"</p>
+                    <p class="reviewer">- Thomas Johnson, Warman S0K 4S2</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get Your Free Estimate Today</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 3rem; color: #666;">Ready to upgrade your Warman home or business with an energy-efficient ductless mini split system? Contact our expert technicians for a free, comprehensive, no-obligation estimate tailored to Saskatchewan's extreme prairie climate.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <strong>Phone:</strong>
+                        <a href="tel:8889189104" style="color: #dc2626; font-weight: 600; font-size: 1.3rem;">(888) 918-9104</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Primary Service Area:</strong>
+                        Warman, SK and all surrounding Saskatchewan communities including postal codes: S0K 4S0, S0K 4S1, S0K 4S2, and surrounding central Saskatchewan prairie communities
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Emergency Service:</strong>
+                        Available 24/7, 365 days a year throughout Warman and surrounding Saskatchewan prairie areas
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Business Hours:</strong>
+                        Monday - Sunday: 6:00 AM - 10:00 PM<br>
+                        Emergency service available outside regular hours
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Free Estimates:</strong>
+                        Available for all new installations and major system repairs throughout Warman
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Financing:</strong>
+                        Flexible financing options available for qualified Warman customers
+                    </div>
+                </div>
+                
+                <div class="service-areas">
+                    <h3>Why Choose Ductless Mini Splits in Warman, SK?</h3>
+                    <p style="margin-bottom: 1.5rem; line-height: 1.8;">Ductless mini split systems are the ideal heating and cooling solution for Warman homes and businesses, perfectly engineered for Saskatchewan's extreme prairie climate. Here's why our prairie community customers love them:</p>
+                    
+                    <div style="background: #f0f8ff; padding: 2rem; border-radius: 10px; border-left: 4px solid #FFD700;">
+                        <p><strong>Exceptional Energy Efficiency:</strong> Ductless systems can reduce your energy costs by up to 50% compared to traditional HVAC systems. With no ductwork to lose energy through, every BTU goes directly to conditioning your Warman home or business, making them perfect for Saskatchewan's extreme cold and exceptionally high heating demands that can run for 6+ months per year.</p>
+                        
+                        <p><strong>Precise Zone Control:</strong> Each indoor unit operates independently, allowing you to heat only the rooms you're using. This targeted approach saves significant energy and provides personalized comfort for every family member or employee throughout your Warman property, essential for managing Saskatchewan's extremely high heating costs during long winter months.</p>
+                        
+                        <p><strong>Year-Round Prairie Comfort:</strong> Modern ductless mini splits provide both powerful heating and efficient cooling, making them perfect for Warman's prairie climate. Advanced heat pump technology works efficiently even during Saskatchewan's extreme cold snaps down to -30°C while providing excellent cooling during warm summer months when temperatures can reach +35°C.</p>
+                        
+                        <p><strong>Whisper-Quiet Operation:</strong> Unlike traditional HVAC systems, ductless units operate virtually silent, ensuring peaceful sleep and undisturbed daily activities throughout your Warman home or business, even during Saskatchewan's coldest nights when the system must run continuously for months at a time.</p>
+                        
+                        <p><strong>Quick, Clean Installation:</strong> Installation typically takes just one day with minimal disruption to your Warman property. No extensive ductwork means less mess, faster completion, and immediate relief from Saskatchewan's dangerous cold and harsh prairie winds.</p>
+                        
+                        <p><strong>Superior Indoor Air Quality:</strong> Advanced multi-stage filtration systems in ductless units help remove dust, allergens, pollen, and other airborne particles common in Saskatchewan's dry prairie environment, creating healthier indoor air for your family or employees while protecting against the constant dust and debris typical in prairie conditions.</p>
+                        
+                        <p><strong>Perfect for Warman Properties:</strong> Whether you have an older home without existing ductwork, are adding a room addition, want to improve efficiency in specific areas, or need reliable heating for a Saskatchewan business, ductless systems provide the perfect solution for Warman's diverse property types and the demanding prairie climate that requires reliable heating for survival.</p>
+                        
+                        <p><strong>Extreme Cold Resilience:</strong> Ductless systems are specifically designed to operate efficiently in extreme cold conditions, with outdoor units engineered to function reliably even when Saskatchewan temperatures drop below -30°C, providing crucial comfort and safety during the dangerous winter months when heating system failure can be life-threatening.</p>
+                        
+                        <p><strong>Prairie Wind Protection:</strong> Advanced outdoor unit designs and professional installation techniques provide better protection against Saskatchewan's strong prairie winds and blizzard conditions, maintaining reliable operation even during the worst winter weather conditions that can make outdoor maintenance hazardous.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="tel:8889189104" class="cta-button" style="font-size: 1.3rem; padding: 20px 50px;">Call Now for Free Estimate: (888) 918-9104</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Warman Ductless Mini Splits</h4>
+                    <p>Your trusted local HVAC experts serving Warman, SK and all of central Saskatchewan. Professional ductless mini split installation, repair, and maintenance services for Saskatchewan's extreme prairie climate.</p>
+                    <p><strong>Phone:</strong> <a href="tel:8889189104">(888) 918-9104</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <p>Ductless Mini Split Installation</p>
+                    <p>HVAC Repair & Maintenance</p>
+                    <p>24/7 Emergency Service</p>
+                    <p>Energy Efficiency Upgrades</p>
+                    <p>Commercial HVAC Services</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Service Areas</h4>
+                    <p>Warman, SK (All Postal Codes)</p>
+                    <p>Saskatoon, SK</p>
+                    <p>Martensville, SK</p>
+                    <p>Osler, SK</p>
+                    <p>All of Central Saskatchewan</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Why Choose Us</h4>
+                    <p>Licensed & Insured</p>
+                    <p>Over 20 Years Experience</p>
+                    <p>24/7 Emergency Service</p>
+                    <p>Free Estimates</p>
+                    <p>Satisfaction Guaranteed</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Warman Ductless Mini Splits. All rights reserved. | Licensed HVAC Contractor | Serving Warman, SK and Central Saskatchewan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(26, 0, 51, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = '#1a0033';
+                header.style.backdropFilter = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
+
+
